@@ -232,7 +232,7 @@ css-recall-learn/
 │   ├── transitions-and-shadows/   # Box/text shadows and transitions
 │   └── using-css-frameworks/      # Bootstrap and Tailwind CSS
 ├── LICENSE
-└── README.md
+└── readme.md
 ```
 
 ## Getting Started
