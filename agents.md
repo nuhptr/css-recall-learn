@@ -20,7 +20,7 @@
   11. `transitions-and-shadows`
   12. `using-css-frameworks`
 - **Lesson Folders**: Use lowercase kebab-case mirroring the chapter titles. Each lesson folder contains `index.html` and `style.css` (plus optional reference screenshots/assets). Do **not** add `.gitkeep` placeholder files.
-- **README Synchronization**: Keep `README.md` (Table of Contents, Learning Roadmap, Curriculum, and Project Structure) in sync when adding, renaming, or completing lessons. Do **not** add video timestamps or a Resources section to `README.md`.
+- **README Synchronization**: Keep `readme.md` (Table of Contents, Learning Roadmap, Curriculum, and Project Structure) in sync when adding, renaming, or completing lessons. Do **not** add video timestamps or a Resources section to `readme.md`.
 
 ## Formatting & Code Style
 
